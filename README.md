@@ -17,6 +17,13 @@
 
 <div dir="rtl">
 
+## 🌐 پیش‌نمایش آنلاین (Live Demo)
+
+* **آدرس سایت دمو:** [https://next-ecommerce-cms-demo.netlify.app](https://next-ecommerce-cms-demo.netlify.app)
+* **ورود به پنل مدیریت (دمو کارفرما):** [https://next-ecommerce-cms-demo.netlify.app/login](https://next-ecommerce-cms-demo.netlify.app/login) *(نسخه دمو برای اجرا روی هاست استاتیک با دیتابیس مرورگری پیاده‌سازی شده است)*
+
+---
+
 ## 📌 معرفی پروژه
 
 پروژه **next-ecommerce-cms** یک سیستم فروشگاهی و مدیریت محتوای (CMS) سطح سازمانی است که با آخرین قابلیت‌های **Next.js 16 (موتور Turbopack، قابلیت `cacheComponents` و Server Actions)**، **React 19**، **TypeScript** و دیتابیس **MongoDB** توسعه یافته است.
