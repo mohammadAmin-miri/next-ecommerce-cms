@@ -19,8 +19,8 @@
 
 ## 🌐 پیش‌نمایش آنلاین (Live Demo)
 
-* **آدرس سایت دمو:** [https://next-ecommerce-cms-demo.netlify.app](https://next-ecommerce-cms-demo.netlify.app)
-* **ورود به پنل مدیریت (دمو کارفرما):** [https://next-ecommerce-cms-demo.netlify.app/login](https://next-ecommerce-cms-demo.netlify.app/login) *(نسخه دمو برای اجرا روی هاست استاتیک با دیتابیس مرورگری پیاده‌سازی شده است)*
+* **آدرس سایت دمو:** [https://p.viracraft.ir/next-ecommerce-cms/](https://p.viracraft.ir/next-ecommerce-cms/)
+* **ورود به پنل مدیریت (دمو کارفرما):** [https://p.viracraft.ir/next-ecommerce-cms/login/](https://p.viracraft.ir/next-ecommerce-cms/login/) *(نسخه دمو برای اجرا روی هاست استاتیک با دیتابیس مرورگری پیاده‌سازی شده است)*
 
 ---
 
