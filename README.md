@@ -22,6 +22,12 @@
 * **آدرس سایت دمو:** [https://p.viracraft.ir/next-ecommerce-cms/](https://p.viracraft.ir/next-ecommerce-cms/)
 * **ورود به پنل مدیریت (دمو کارفرما):** [https://p.viracraft.ir/next-ecommerce-cms/login/](https://p.viracraft.ir/next-ecommerce-cms/login/) *(نسخه دمو برای اجرا روی هاست استاتیک با دیتابیس مرورگری پیاده‌سازی شده است)*
 
+### 📸 پیش‌نمایش رابط کاربری
+
+| داشبورد مدیریت (`DEMO_ADMIN`) |
+| :---: |
+| ![داشبورد مدیریت](./docs/screenshots/next-ecommerce-cms-dashboard.png) |
+
 ---
 
 ## 📌 معرفی پروژه
